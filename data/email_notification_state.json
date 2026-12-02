@@ -1,32 +1,32 @@
 {
   "schema_version": 2,
-  "last_seen_level": 1,
+  "last_seen_level": 4,
   "last_seen_context": "rain",
   "groups": {
     "operational": {
-      "last_notified_level": null,
-      "last_notified_context": null,
-      "last_sent_at": "2026-11-30T08:01:46.441464+00:00",
-      "last_attempt_at": "2026-11-30T08:01:44.898734+00:00",
-      "last_event": "recovery",
-      "last_result": "no_event",
+      "last_notified_level": 4,
+      "last_notified_context": "rain",
+      "last_sent_at": "2026-12-02T00:01:48.729502+00:00",
+      "last_attempt_at": "2026-12-02T00:01:47.303029+00:00",
+      "last_event": "entry",
+      "last_result": "sent",
       "last_error": null,
       "last_message_id": [
         null
       ]
     },
     "managers": {
-      "last_notified_level": null,
-      "last_notified_context": null,
-      "last_sent_at": "2026-11-27T12:46:18.058252+00:00",
-      "last_attempt_at": "2026-11-27T12:46:17.386439+00:00",
-      "last_event": "recovery",
-      "last_result": "no_event",
+      "last_notified_level": 4,
+      "last_notified_context": "rain",
+      "last_sent_at": "2026-12-02T00:01:49.593899+00:00",
+      "last_attempt_at": "2026-12-02T00:01:48.729631+00:00",
+      "last_event": "entry",
+      "last_result": "sent",
       "last_error": null,
       "last_message_id": [
         null
       ]
     }
   },
-  "updated_at": "2026-12-01T23:45:49.605680+00:00"
+  "updated_at": "2026-12-02T00:01:47.302945+00:00"
 }
