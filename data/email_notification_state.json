@@ -9,7 +9,7 @@
       "last_sent_at": "2026-12-03T05:01:01.378311+00:00",
       "last_attempt_at": "2026-12-03T05:01:00.406113+00:00",
       "last_event": "recovery",
-      "last_result": "sent",
+      "last_result": "no_event",
       "last_error": null,
       "last_message_id": [
         null
@@ -28,5 +28,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-03T05:01:00.406000+00:00"
+  "updated_at": "2026-12-03T05:15:48.732378+00:00"
 }
