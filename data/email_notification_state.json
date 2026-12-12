@@ -9,7 +9,7 @@
       "last_sent_at": "2026-12-12T01:30:52.673028+00:00",
       "last_attempt_at": "2026-12-12T01:30:51.887707+00:00",
       "last_event": "escalation",
-      "last_result": "sent",
+      "last_result": "no_event",
       "last_error": null,
       "last_message_id": [
         null
@@ -21,12 +21,12 @@
       "last_sent_at": "2026-12-12T01:30:53.206989+00:00",
       "last_attempt_at": "2026-12-12T01:30:52.673149+00:00",
       "last_event": "entry",
-      "last_result": "sent",
+      "last_result": "no_event",
       "last_error": null,
       "last_message_id": [
         null
       ]
     }
   },
-  "updated_at": "2026-12-12T01:30:51.887608+00:00"
+  "updated_at": "2026-12-12T01:46:03.556545+00:00"
 }
