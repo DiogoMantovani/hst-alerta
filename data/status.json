@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-20T14:30:50.329676-03:00",
+  "generated_at": "2026-12-20T14:34:54.728950-03:00",
   "location": {
     "city": "Petrópolis",
     "state": "RJ",
@@ -23,7 +23,7 @@
         "reference_station": "Bingen - Geo",
         "reference_distance_km": 1.66,
         "bingen_status": "ok",
-        "bingen_age_hours": 0.3,
+        "bingen_age_hours": 0.4,
         "bingen_short_window": "24 h (substituto conservador)",
         "bingen_short_mm": 9.6,
         "bingen_24h_mm": 9.6,
@@ -66,7 +66,7 @@
           "official_at": "2026-12-19T05:09:33-03:00",
           "effective_at": "2026-12-19T05:09:33-03:00",
           "first_seen_at": "2026-12-19T05:15:55.443668-03:00",
-          "last_seen_at": "2026-12-20T14:30:50.329368-03:00",
+          "last_seen_at": "2026-12-20T14:34:54.728737-03:00",
           "historical": true
         },
         "cemaden_hydrological": {
@@ -76,7 +76,7 @@
           "official_at": "2026-12-15T17:09:07-03:00",
           "effective_at": "2026-12-15T17:09:07-03:00",
           "first_seen_at": "2026-12-15T17:15:52.401763-03:00",
-          "last_seen_at": "2026-12-20T14:30:50.329368-03:00",
+          "last_seen_at": "2026-12-20T14:34:54.728737-03:00",
           "historical": true
         }
       },
@@ -105,13 +105,13 @@
       "risk": "Sem atualização oficial recente",
       "level": null,
       "official_updated_at": "2026-12-19T05:09:33-03:00",
-      "age_hours": 33.3,
+      "age_hours": 33.4,
       "last_known_risk": "Baixo",
       "last_known_level": 2,
       "last_known_updated_at": "2026-12-19T05:09:33-03:00",
       "freshness_limit_hours": 24,
       "message": "Sem atualização oficial relevante nas últimas 24 h. Isso não significa ausência de risco.",
-      "collected_at": "2026-12-20T14:30:23.951693-03:00",
+      "collected_at": "2026-12-20T14:34:25.940073-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=1",
       "error": null
     },
@@ -128,7 +128,7 @@
       "last_known_updated_at": "2026-12-15T17:09:07-03:00",
       "freshness_limit_hours": 24,
       "message": "Sem atualização oficial relevante nas últimas 24 h. Isso não significa ausência de risco.",
-      "collected_at": "2026-12-20T14:30:24.977327-03:00",
+      "collected_at": "2026-12-20T14:34:27.179948-03:00",
       "url": "https://painelcemadenrj.defesacivil.rj.gov.br/monitoramento/v2/municipio/?action=2",
       "error": null
     },
@@ -142,7 +142,7 @@
       "active_count": 0,
       "starts_at": null,
       "ends_at": null,
-      "collected_at": "2026-12-20T14:30:31.489615-03:00",
+      "collected_at": "2026-12-20T14:34:35.113644-03:00",
       "url": "https://apiprevmet3.inmet.gov.br/avisos/ativos",
       "error": null
     },
@@ -159,9 +159,9 @@
         "rss": "https://www.petropolis.rj.gov.br/pmp/index.php/noticias/itemlist/user/257-jornalismo?format=feed&type=rss"
       },
       "routes": {
-        "rss_jornalismo": {
+        "boletim_meteorologico": {
           "status": "unavailable",
-          "url": "https://www.petropolis.rj.gov.br/pmp/index.php/noticias/itemlist/user/257-jornalismo?format=feed&type=rss",
+          "url": "https://www.petropolis.rj.gov.br/pmp/index.php/boletim-meteorologico-defesa-civil",
           "error": "ConnectTimeout"
         },
         "portal": {
@@ -174,9 +174,9 @@
           "url": "https://www.petropolis.rj.gov.br/pmp/index.php/noticias/itemlist/user/257-jornalismo",
           "error": "ConnectTimeout"
         },
-        "boletim_meteorologico": {
+        "rss_jornalismo": {
           "status": "unavailable",
-          "url": "https://www.petropolis.rj.gov.br/pmp/index.php/boletim-meteorologico-defesa-civil",
+          "url": "https://www.petropolis.rj.gov.br/pmp/index.php/noticias/itemlist/user/257-jornalismo?format=feed&type=rss",
           "error": "ConnectTimeout"
         },
         "tag_defesa_civil": {
@@ -196,6 +196,11 @@
         "used": true,
         "can_escalate": false,
         "routes": {
+          "boletim_meteorologico": {
+            "status": "unavailable",
+            "official_url": "https://www.petropolis.rj.gov.br/pmp/index.php/boletim-meteorologico-defesa-civil",
+            "error": "ReadTimeout"
+          },
           "tag_defesa_civil": {
             "status": "unavailable",
             "official_url": "https://www.petropolis.rj.gov.br/pmp/index.php/component/tags/tag/defesa-civil",
@@ -204,11 +209,6 @@
           "jornalismo": {
             "status": "unavailable",
             "official_url": "https://www.petropolis.rj.gov.br/pmp/index.php/noticias/itemlist/user/257-jornalismo",
-            "error": "ReadTimeout"
-          },
-          "boletim_meteorologico": {
-            "status": "unavailable",
-            "official_url": "https://www.petropolis.rj.gov.br/pmp/index.php/boletim-meteorologico-defesa-civil",
             "error": "ReadTimeout"
           },
           "news_index": {
@@ -227,7 +227,7 @@
         "stage_hours": 48,
         "operational_signal_hours": 12
       },
-      "collected_at": "2026-12-20T14:30:32.893609-03:00",
+      "collected_at": "2026-12-20T14:34:36.934796-03:00",
       "url": "https://www.petropolis.rj.gov.br/pmp/index.php/defesa-civil",
       "status": "cache_only",
       "stage": null,
@@ -258,7 +258,7 @@
       "type": "referência regional"
     },
     "status": "unavailable",
-    "collected_at": "2026-12-20T14:30:25.919467-03:00",
+    "collected_at": "2026-12-20T14:34:28.371778-03:00",
     "url": "https://apitempo.inmet.gov.br/estacao/2026-12-19/2026-12-20/A610",
     "error": "https://apitempo.inmet.gov.br/estacao/2026-12-19/2026-12-20/A610 -> HTTP 204 sem conteúdo | https://apitempo.inmet.gov.br/estacao/dados/2026-12-20 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-20 | https://apitempo.inmet.gov.br/estacao/dados/2026-12-19 -> 404 Client Error: Not Found for url: https://apitempo.inmet.gov.br/estacao/dados/2026-12-19"
   },
@@ -273,7 +273,7 @@
       "longitude": -43.19345
     },
     "observed_at": "2026-12-20T14:30:00-03:00",
-    "age_hours": 0.0,
+    "age_hours": 0.1,
     "temperature_c": 26.4,
     "apparent_temperature_c": 30.5,
     "humidity_pct": 74.0,
@@ -283,7 +283,7 @@
     "wind_gust_kmh": 30.6,
     "weather_code": 96,
     "condition": "Trovoada com granizo fraco",
-    "collected_at": "2026-12-20T14:30:28.254191-03:00",
+    "collected_at": "2026-12-20T14:34:30.872970-03:00",
     "url": "https://api.open-meteo.com/v1/forecast?latitude=-22.50825&longitude=-43.19345&current=temperature_2m%2Crelative_humidity_2m%2Capparent_temperature%2Cprecipitation%2Crain%2Cweather_code%2Cwind_speed_10m%2Cwind_gusts_10m&timezone=America%2FSao_Paulo",
     "message": "Referência complementar próxima ao HST. Não substitui INMET, CEMADEN ou Defesa Civil para alertas oficiais.",
     "error": null
@@ -299,7 +299,7 @@
       "longitude": -43.19345
     },
     "operational_radius_km": 5,
-    "grid_updated_at": "2026-12-20T14:30:28.328441-03:00",
+    "grid_updated_at": "2026-12-20T14:34:31.064118-03:00",
     "grid": [
       {
         "latitude": -22.601055,
@@ -945,26 +945,26 @@
       "status": "ok",
       "provider": "RainViewer",
       "host": "https://tilecache.rainviewer.com",
-      "path": "/v2/radar/670fea2144e9",
-      "frame_time": "2026-12-20T14:20:00-03:00",
-      "generated_unix": 1797787527,
+      "path": "/v2/radar/874b61f69358",
+      "frame_time": "2026-12-20T14:30:00-03:00",
+      "generated_unix": 1797787823,
       "tile_color_scheme": 2,
       "url": "https://api.rainviewer.com/public/weather-maps.json",
       "error": null
     },
-    "collected_at": "2026-12-20T14:30:28.328441-03:00",
+    "collected_at": "2026-12-20T14:34:31.064118-03:00",
     "message": "Mapa complementar. Alertas e níveis HST permanecem baseados nas fontes oficiais integradas."
   },
   "pluviometers": {
     "provider": "CEMADEN",
     "status": "ok",
     "source_note": "Chuvas do Mapa Interativo do CEMADEN; horários em UTC convertidos para Brasília. Coordenadas estáticas são usadas somente para ordenar as estações por distância do HST.",
-    "collected_at": "2026-12-20T14:30:28.838986-03:00",
+    "collected_at": "2026-12-20T14:34:31.739935-03:00",
     "url": "https://resources.cemaden.gov.br/graficos/interativo/getJson2.php?uf=RJ",
     "total_stations": 25,
-    "recent_stations": 14,
-    "hidden_stations": 11,
-    "time_anomaly_stations": 4,
+    "recent_stations": 13,
+    "hidden_stations": 12,
+    "time_anomaly_stations": 5,
     "georeferenced_stations": 20,
     "coordinate_source": "cadastro estático consolidado das estações CEMADEN",
     "highest_1h": {
@@ -984,7 +984,7 @@
       "distance_to_hst_km": 1.66,
       "raw_timestamp": "20/12/26 17:10",
       "observed_at": "2026-12-20T14:10:00-03:00",
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "last_mm": 0.0,
       "acc1h_mm": null,
       "acc3h_mm": null,
@@ -1007,7 +1007,7 @@
         "distance_to_hst_km": 1.66,
         "raw_timestamp": "20/12/26 17:10",
         "observed_at": "2026-12-20T14:10:00-03:00",
-        "age_hours": 0.3,
+        "age_hours": 0.4,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1022,13 +1022,13 @@
       {
         "id": 3318,
         "name": "Rua Araruama/Quitandinha",
-        "status": "ok",
+        "status": "time_anomaly",
         "latitude": -22.52,
         "longitude": -43.22,
         "distance_to_hst_km": 3.02,
-        "raw_timestamp": "20/12/26 16:50",
-        "observed_at": "2026-12-20T13:50:00-03:00",
-        "age_hours": 0.7,
+        "raw_timestamp": "20/12/26 17:50",
+        "observed_at": "2026-12-20T14:50:00-03:00",
+        "age_hours": -0.3,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1049,7 +1049,7 @@
         "distance_to_hst_km": 3.19,
         "raw_timestamp": "20/12/26 17:10",
         "observed_at": "2026-12-20T14:10:00-03:00",
-        "age_hours": 0.3,
+        "age_hours": 0.4,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1057,7 +1057,7 @@
         "acc12h_mm": null,
         "acc24h_mm": 15.2,
         "acc48h_mm": 19.4,
-        "acc72h_mm": 33.0,
+        "acc72h_mm": 32.6,
         "acc96h_mm": 79.8,
         "station_type": 10
       },
@@ -1078,7 +1078,7 @@
         "acc12h_mm": null,
         "acc24h_mm": 6.32,
         "acc48h_mm": 7.1,
-        "acc72h_mm": 19.18,
+        "acc72h_mm": 18.98,
         "acc96h_mm": 54.47,
         "station_type": 1
       },
@@ -1091,7 +1091,7 @@
         "distance_to_hst_km": 3.43,
         "raw_timestamp": "20/12/26 17:10",
         "observed_at": "2026-12-20T14:10:00-03:00",
-        "age_hours": 0.3,
+        "age_hours": 0.4,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1100,7 +1100,7 @@
         "acc24h_mm": 11.8,
         "acc48h_mm": 18.8,
         "acc72h_mm": 27.0,
-        "acc96h_mm": 58.2,
+        "acc96h_mm": 58.0,
         "station_type": 10
       },
       {
@@ -1112,7 +1112,7 @@
         "distance_to_hst_km": 3.43,
         "raw_timestamp": "20/12/26 16:10",
         "observed_at": "2026-12-20T13:10:00-03:00",
-        "age_hours": 1.3,
+        "age_hours": 1.4,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1133,7 +1133,7 @@
         "distance_to_hst_km": 3.81,
         "raw_timestamp": "05/01/25 11:00",
         "observed_at": "2025-01-05T08:00:00-03:00",
-        "age_hours": 17142.5,
+        "age_hours": 17142.6,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1162,7 +1162,7 @@
         "acc12h_mm": null,
         "acc24h_mm": 6.54,
         "acc48h_mm": 7.14,
-        "acc72h_mm": 16.03,
+        "acc72h_mm": 15.83,
         "acc96h_mm": 47.78,
         "station_type": 1
       },
@@ -1175,7 +1175,7 @@
         "distance_to_hst_km": 4.01,
         "raw_timestamp": "20/12/26 16:00",
         "observed_at": "2026-12-20T13:00:00-03:00",
-        "age_hours": 1.5,
+        "age_hours": 1.6,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1204,7 +1204,7 @@
         "acc12h_mm": null,
         "acc24h_mm": 10.45,
         "acc48h_mm": 10.45,
-        "acc72h_mm": 29.46,
+        "acc72h_mm": 28.87,
         "acc96h_mm": 81.47,
         "station_type": 1
       },
@@ -1259,7 +1259,7 @@
         "distance_to_hst_km": 12.43,
         "raw_timestamp": "20/12/26 18:00",
         "observed_at": "2026-12-20T15:00:00-03:00",
-        "age_hours": -0.5,
+        "age_hours": -0.4,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1280,10 +1280,10 @@
         "distance_to_hst_km": 14.79,
         "raw_timestamp": "20/12/26 16:30",
         "observed_at": "2026-12-20T13:30:00-03:00",
-        "age_hours": 1.0,
+        "age_hours": 1.1,
         "last_mm": 0.2,
-        "acc1h_mm": 0.2,
-        "acc3h_mm": 0.4,
+        "acc1h_mm": null,
+        "acc3h_mm": 0.2,
         "acc6h_mm": 0.6,
         "acc12h_mm": 1.4,
         "acc24h_mm": 3.0,
@@ -1301,16 +1301,16 @@
         "distance_to_hst_km": 15.51,
         "raw_timestamp": "20/12/26 17:00",
         "observed_at": "2026-12-20T14:00:00-03:00",
-        "age_hours": 0.5,
+        "age_hours": 0.6,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": 0.2,
-        "acc6h_mm": 0.6,
+        "acc6h_mm": 0.4,
         "acc12h_mm": 1.0,
         "acc24h_mm": 2.0,
         "acc48h_mm": 3.8,
         "acc72h_mm": 7.0,
-        "acc96h_mm": 37.69,
+        "acc96h_mm": 36.71,
         "station_type": 1
       },
       {
@@ -1322,7 +1322,7 @@
         "distance_to_hst_km": 17.6,
         "raw_timestamp": "20/12/26 17:10",
         "observed_at": "2026-12-20T14:10:00-03:00",
-        "age_hours": 0.3,
+        "age_hours": 0.4,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1331,7 +1331,7 @@
         "acc24h_mm": 5.33,
         "acc48h_mm": 5.33,
         "acc72h_mm": 10.51,
-        "acc96h_mm": 42.41,
+        "acc96h_mm": 39.26,
         "station_type": 1
       },
       {
@@ -1364,14 +1364,14 @@
         "distance_to_hst_km": 20.01,
         "raw_timestamp": "20/12/26 17:10",
         "observed_at": "2026-12-20T14:10:00-03:00",
-        "age_hours": 0.3,
+        "age_hours": 0.4,
         "last_mm": 0.2,
         "acc1h_mm": 0.2,
         "acc3h_mm": 0.8,
         "acc6h_mm": 1.4,
         "acc12h_mm": 1.6,
         "acc24h_mm": 3.4,
-        "acc48h_mm": 12.33,
+        "acc48h_mm": 12.13,
         "acc72h_mm": 22.9,
         "acc96h_mm": 28.9,
         "station_type": 1
@@ -1427,7 +1427,7 @@
         "distance_to_hst_km": null,
         "raw_timestamp": "16/03/25 05:10",
         "observed_at": "2025-03-16T02:10:00-03:00",
-        "age_hours": 15468.3,
+        "age_hours": 15468.4,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1448,7 +1448,7 @@
         "distance_to_hst_km": null,
         "raw_timestamp": "08/12/26 12:00",
         "observed_at": "2026-12-08T09:00:00-03:00",
-        "age_hours": 293.5,
+        "age_hours": 293.6,
         "last_mm": 0.2,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1469,7 +1469,7 @@
         "distance_to_hst_km": null,
         "raw_timestamp": "31/12/16 23:00",
         "observed_at": "2016-12-31T21:00:00-02:00",
-        "age_hours": 87377.5,
+        "age_hours": 87377.6,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1490,7 +1490,7 @@
         "distance_to_hst_km": null,
         "raw_timestamp": "22/05/26 20:30",
         "observed_at": "2026-05-22T17:30:00-03:00",
-        "age_hours": 5085.0,
+        "age_hours": 5085.1,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1511,7 +1511,7 @@
         "distance_to_hst_km": null,
         "raw_timestamp": "27/11/26 12:30",
         "observed_at": "2026-11-27T09:30:00-03:00",
-        "age_hours": 557.0,
+        "age_hours": 557.1,
         "last_mm": 0.0,
         "acc1h_mm": null,
         "acc3h_mm": null,
@@ -1531,7 +1531,7 @@
     "status": "ok",
     "municipality_code": "3303906",
     "municipality": "Petrópolis/RJ",
-    "collected_at": "2026-12-20T14:30:29.982606-03:00",
+    "collected_at": "2026-12-20T14:34:33.254420-03:00",
     "url": "https://apiprevmet3.inmet.gov.br/previsao/3303906",
     "days": [
       {
@@ -2113,7 +2113,7 @@
     "whatsapp": "(21) 98040-0113",
     "home_url": "https://elovias.com.br/home",
     "map_url": "https://elovias.com.br/mapa",
-    "collected_at": "2026-12-20T14:30:50.117535-03:00",
+    "collected_at": "2026-12-20T14:34:54.388223-03:00",
     "message": "Dados consultados diretamente na API pública usada pelo portal oficial da Elovias. Ausência de aviso ativo não equivale a garantia de tráfego livre.",
     "error": null
   },
