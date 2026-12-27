@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "last_seen_level": 1,
-  "last_seen_context": "rain",
+  "last_seen_context": "geo",
   "groups": {
     "operational": {
       "last_notified_level": null,
@@ -28,5 +28,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-27T02:45:56.121932+00:00"
+  "updated_at": "2026-12-27T03:01:18.382063+00:00"
 }
