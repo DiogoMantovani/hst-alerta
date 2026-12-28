@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "last_seen_level": 3,
+  "last_seen_level": 2,
   "last_seen_context": "rain",
   "groups": {
     "operational": {
-      "last_notified_level": 3,
-      "last_notified_context": "rain",
-      "last_sent_at": "2026-12-27T17:45:53.114194+00:00",
-      "last_attempt_at": "2026-12-27T17:45:51.829430+00:00",
-      "last_event": "entry",
-      "last_result": "no_event",
+      "last_notified_level": null,
+      "last_notified_context": null,
+      "last_sent_at": "2026-12-28T00:31:01.250193+00:00",
+      "last_attempt_at": "2026-12-28T00:31:00.031150+00:00",
+      "last_event": "recovery",
+      "last_result": "sent",
       "last_error": null,
       "last_message_id": [
         null
@@ -28,5 +28,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-28T00:15:56.343856+00:00"
+  "updated_at": "2026-12-28T00:31:00.031049+00:00"
 }
