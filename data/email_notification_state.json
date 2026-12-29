@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "last_seen_level": 3,
-  "last_seen_context": "rain",
+  "last_seen_context": "geo",
   "groups": {
     "operational": {
       "last_notified_level": 3,
-      "last_notified_context": "rain",
-      "last_sent_at": "2026-12-28T21:15:57.695056+00:00",
-      "last_attempt_at": "2026-12-28T21:15:56.834592+00:00",
-      "last_event": "entry",
-      "last_result": "no_event",
+      "last_notified_context": "geo",
+      "last_sent_at": "2026-12-29T08:45:58.357700+00:00",
+      "last_attempt_at": "2026-12-29T08:45:57.211428+00:00",
+      "last_event": "context_change",
+      "last_result": "sent",
       "last_error": null,
       "last_message_id": [
         null
@@ -28,5 +28,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T08:30:55.758089+00:00"
+  "updated_at": "2026-12-29T08:45:57.211326+00:00"
 }
