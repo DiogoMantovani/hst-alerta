@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "last_seen_level": 3,
+  "last_seen_level": 2,
   "last_seen_context": "general",
   "groups": {
     "operational": {
-      "last_notified_level": 3,
-      "last_notified_context": "general",
-      "last_sent_at": "2026-12-29T12:01:29.442090+00:00",
-      "last_attempt_at": "2026-12-29T12:01:28.078456+00:00",
-      "last_event": "context_change",
-      "last_result": "no_event",
+      "last_notified_level": null,
+      "last_notified_context": null,
+      "last_sent_at": "2026-12-29T13:01:19.164967+00:00",
+      "last_attempt_at": "2026-12-29T13:01:18.306154+00:00",
+      "last_event": "recovery",
+      "last_result": "sent",
       "last_error": null,
       "last_message_id": [
         null
@@ -28,5 +28,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T12:45:54.777416+00:00"
+  "updated_at": "2026-12-29T13:01:18.306072+00:00"
 }
