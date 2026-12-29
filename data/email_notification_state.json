@@ -5,11 +5,11 @@
   "groups": {
     "operational": {
       "last_notified_level": 3,
-      "last_notified_context": "geo",
-      "last_sent_at": "2026-12-29T08:45:58.357700+00:00",
-      "last_attempt_at": "2026-12-29T08:45:57.211428+00:00",
+      "last_notified_context": "general",
+      "last_sent_at": "2026-12-29T12:01:29.442090+00:00",
+      "last_attempt_at": "2026-12-29T12:01:28.078456+00:00",
       "last_event": "context_change",
-      "last_result": "no_event",
+      "last_result": "sent",
       "last_error": null,
       "last_message_id": [
         null
@@ -28,5 +28,5 @@
       ]
     }
   },
-  "updated_at": "2026-12-29T11:45:53.188547+00:00"
+  "updated_at": "2026-12-29T12:01:28.078353+00:00"
 }
